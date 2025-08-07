@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">MyPortfolio</h1>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="theme-toggle" class="theme-toggle">
+        <i class="fas fa-moon"></i>
+      </button>
+    </nav>
+  </header>
+
+  <section id="about" class="section">
+    <div class="about-content">
+      <div class="about-text">
+        <h2>About Me</h2>
+        <p>Hello! I'm Hareem Chaudhary, A Front-End Developer passionate about building clean and responsive websites.</p>
+      </div>
+      <div class="about-image">
+        <img src="images.jpg" alt="Profile Image" class="profile-img">
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <h2>Skills</h2>
+    <ul class="skills-list">
+      <li><i class="fab fa-html5"></i> HTML</li>
+      <li><i class="fab fa-css3-alt"></i> CSS</li>
+      <li><i class="fab fa-js-square"></i> JavaScript</li>
+      <li><i class="fab fa-python"></i> Python AI</li>
+    </ul>
+  </section>
+
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+          <div class="project">
+        <h3>Project One</h3>
+        <p>Welwyn Taxi London Airport - <a href="https://www.welwyntaxislondonairports.co.uk/" target="_blank" class="project-link">Visit Website</a></p>
+        <img src="s1.jpg.png" alt="Welwyn Taxi London Airport Website" class="project-image">
+        <p class="project-description">The website Welwyn Taxis London Airports offers reliable taxi services for local and long-distance travel, specializing in airport transfers to and from London airports. It allows users to book rides online, get fare estimates, and access contact details easily.</p>
+      </div>
+          <div class="project">
+        <h3>Project Two</h3>
+        <p>Breast cancer detector AI web app (fyp)</p>
+        <img src="s2.jpg" alt="Breast Cancer Detector AI Web App" class="project-image">
+        <p class="project-description">This web app uses AI and machine learning to predict the likelihood of breast cancer based on medical input data. It provides quick, data-driven results to support early diagnosis and healthcare decision-making.</p>
+      </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <p>Email: hureemmahmood@gmail.com</p>
+    <p>Contact: 03039372929</p>
+  </section>
+</body>
+</html>
